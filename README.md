@@ -10,4 +10,4 @@ python exifpeek.py photo1.jpg photo2.jpg
 ```
 
 ### Need to Batch Compress & Strip EXIF Offline?
-Check out **[Offline Batch Image Compressor & EXIF Cleaner ($6)](https://gumroad.com)** — single HTML file, batch WebP/JPEG compression, and 1-click `.zip` download with zero uploads.
+Check out **[Offline Batch Image Compressor & EXIF Cleaner ($6)](https://jjht7user.gumroad.com/l/iwqlpm)** — single HTML file, batch WebP/JPEG compression, and 1-click `.zip` download with zero uploads.
